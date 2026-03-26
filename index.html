@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyougetsu-an - Your Perfect Kyoto Guesthouse Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Kyougetsu-an</div>
+            <div class="nav-links">
+                <a href="#rooms">Rooms</a>
+                <a href="#amenities">Amenities</a>
+                <a href="#location">Location</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact" class="btn-nav">Book Now</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Your Home Away From Home in Kyoto</h1>
+            <p class="hero-subtitle">Spacious guesthouse for families & groups • Up to 10 guests • 8 min from Kyoto Station</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Check Availability</a>
+                <a href="#rooms" class="btn btn-secondary">Explore Property</a>
+            </div>
+        </div>
+        <div class="hero-slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose Kyougetsu-an</h2>
+            <p class="section-subtitle">Your central hub for touring Kyoto and the Kansai area</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Entire House</h3>
+                    <p>Completely renovated interior with modern amenities. The whole house is yours for ultimate privacy and comfort.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Prime Location</h3>
+                    <p>6-minute walk from JR Nishioji station, 1 stop from Kyoto station. Easy access to trains, buses, and attractions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Perfect for Groups</h3>
+                    <p>Accommodates up to 10 guests with Japanese-style rooms, 2 toilets, and spacious living areas.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Fully Equipped</h3>
+                    <p>Complete kitchen with dishes, utensils, rice cooker, and complimentary coffee, tea, and instant ramen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Overview -->
+    <section class="property-overview">
+        <div class="container">
+            <h2 class="section-title">The Property</h2>
+            <p class="section-subtitle">A completely renovated guesthouse with everything you need</p>
+            <div class="property-grid">
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="images/image-7.jpg" alt="Japanese style tatami room">
+                    </div>
+                    <div class="property-info">
+                        <h3>Japanese Style Rooms</h3>
+                        <p>Authentic tatami rooms offering traditional Japanese comfort with modern amenities</p>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="images/image-5.jpg" alt="Modern kitchen">
+                    </div>
+                    <div class="property-info">
+                        <h3>Furnished Kitchen</h3>
+                        <p>Fully equipped with pots, pans, rice cooker, and all essentials for home cooking</p>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="images/image-6.jpg" alt="Living space">
+                    </div>
+                    <div class="property-info">
+                        <h3>Comfortable Living</h3>
+                        <p>2 flat screen TVs, work space, and entertainment options for the whole family</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-index="0">
+                    <img src="images/image-1.jpg" alt="Kyougetsu-an interior view 1">
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <img src="images/image-2.jpg" alt="Kyougetsu-an interior view 2">
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="images/image-3.jpg" alt="Kyougetsu-an interior view 3">
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <img src="images/image-4.jpg" alt="Kyougetsu-an interior view 4">
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <img src="images/image-5.jpg" alt="Kyougetsu-an interior view 5">
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="images/image-6.jpg" alt="Japanese style room">
+                </div>
+                <div class="gallery-item" data-index="6">
+                    <img src="images/image-7.jpg" alt="Kitchen area">
+                </div>
+                <!-- <div class="gallery-item" data-index="7">
+                    <img src="images/room-3.avif" alt="Living space">
+                </div>
+                <div class="gallery-item" data-index="8">
+                    <img src="images/hero-1.avif" alt="Kyougetsu-an exterior">
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities -->
+    <section class="amenities" id="amenities">
+        <div class="container">
+            <h2 class="section-title">Amenities</h2>
+            <p class="section-subtitle">Everything you need for a comfortable stay</p>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <i class="fas fa-car"></i>
+                    <span>Free Parking</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-wifi"></i>
+                    <span>High Speed Wi-Fi</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-coffee"></i>
+                    <span>Free Coffee & Tea</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-tv"></i>
+                    <span>2 Flat Screen TVs</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-tshirt"></i>
+                    <span>Washer & Dryer</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-bath"></i>
+                    <span>Automatic Bath</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-bed"></i>
+                    <span>Linens & Towels</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-soap"></i>
+                    <span>Toiletries Included</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-wind"></i>
+                    <span>Hair Dryer & Iron</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-laptop"></i>
+                    <span>Work Space</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-child"></i>
+                    <span>Kids DVDs & Games</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-utensils"></i>
+                    <span>Full Kitchen</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2 class="section-title">Guest Reviews</h2>
+            <div class="rating-summary">
+                <div class="rating-score">5.0</div>
+                <div class="rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="rating-text">Exceptional · Based on verified guest reviews</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">T</div>
+                            <div>
+                                <h4>Thomas</h4>
+                                <p>United Kingdom</p>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Absolutely perfect for our family trip! The whole house was spotless and completely renovated. Having 2 toilets and a full kitchen made everything so convenient. Location is excellent - just minutes from the station and surrounded by restaurants."</p>
+                    <span class="review-date">March 2026</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">M</div>
+                            <div>
+                                <h4>Maria</h4>
+                                <p>Spain</p>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"We stayed with 8 people and had plenty of space. The Japanese-style rooms were beautiful and comfortable. Free washer/dryer was a lifesaver! Walking distance to Aeon mall and To-ji temple. Host was very responsive. Highly recommend!"</p>
+                    <span class="review-date">February 2026</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">K</div>
+                            <div>
+                                <h4>Kevin</h4>
+                                <p>Australia</p>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Best accommodation in Kyoto! The house has everything - fully equipped kitchen, comfortable beds, fast WiFi, and even kids' DVDs. Free parking was a huge bonus. Only 6 minutes to JR station. The house felt like our own home. Will definitely return!"</p>
+                    <span class="review-date">January 2026</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">S</div>
+                            <div>
+                                <h4>Sophie</h4>
+                                <p>France</p>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Incredible value! The entire house was ours with modern amenities and traditional Japanese charm. Automatic bath was amazing after long days of sightseeing. Location is perfect - close to everything but quiet at night. Complimentary coffee and tea was a nice touch!"</p>
+                    <span class="review-date">December 2025</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location -->
+    <section class="location" id="location">
+        <div class="container">
+            <h2 class="section-title">Location</h2>
+            <p class="section-subtitle">Easy access to everything Kyoto has to offer</p>
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>Transportation</h3>
+                    <ul class="location-list">
+                        <li><i class="fas fa-train"></i> 6-minute walk to JR Nishioji Station (1 stop from Kyoto Station)</li>
+                        <li><i class="fas fa-bus"></i> 1-minute walk to Nishioji-Kujo bus stop</li>
+                        <li><i class="fas fa-car"></i> Free parking for 1 small car</li>
+                    </ul>
+                    
+                    <h3>Nearby Attractions</h3>
+                    <ul class="location-list">
+                        <li><i class="fas fa-torii-gate"></i> To-ji Temple - 18-minute walk</li>
+                        <li><i class="fas fa-shopping-cart"></i> Aeon Mall - 5-minute walk</li>
+                        <li><i class="fas fa-utensils"></i> Yakiniku Moriyoshi - Next door</li>
+                        <li><i class="fas fa-store"></i> Convenience stores & restaurants nearby</li>
+                    </ul>
+                </div>
+                <div class="location-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>Nishioji, Minami Ward, Kyoto</p>
+                        <p class="map-note">Central location with easy access to public transport</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Ready to Experience Kyoto?</h2>
+            <p>Book your stay at Kyougetsu-an and make unforgettable memories</p>
+            <a href="#contact" class="btn btn-primary btn-large">Check Availability</a>
+            <p class="cta-note">Free cancellation up to 7 days before arrival</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Book Your Stay</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Have questions? We're here to help make your Kyoto experience perfect.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Contact via booking platform</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Response within 24 hours</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Cash, Credit Card, PayPay/Alipay accepted</span>
+                        </div>
+                    </div>
+                    <div class="cancellation-policy">
+                        <h4>Cancellation Policy</h4>
+                        <p>Free cancellation up to 7 days before arrival. Full charge applies for cancellations within 7 days of arrival.</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="inquiryForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Check-in Date">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Check-out Date">
+                        </div>
+                        <div class="form-group">
+                            <input type="number" placeholder="Number of Guests" min="1" max="10">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Kyougetsu-an</h4>
+                    <p>Your home away from home in Kyoto</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Nishioji, Minami Ward<br>Kyoto, Japan</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kyougetsu-an. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA Button -->
+    <div class="sticky-cta" id="stickyCta">
+        <a href="#contact" class="btn btn-primary">Book Now</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
